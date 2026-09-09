@@ -173,7 +173,8 @@
     font-size: 48px;
     font-weight: 900;
     font-family: "Oswald", sans-serif;
-    border-bottom: 4px solid;
+    border-bottom-width: 4px;
+    border-bottom-style: solid;
 }
 
 #dp-wrapper.erau-wrapper h4 {
